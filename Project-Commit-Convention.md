@@ -11,3 +11,5 @@
 `test` : 테스트 코드, 리펙토링 테스트 코드 추가
 
 `chore` : 빌드 업무 수정, 패키지 매니저 수정
+
+[Type] #issue_number - description 과 같은 형식으로 작성
